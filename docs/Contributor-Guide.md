@@ -1,3 +1,7 @@
+---
+noIndex: true
+---
+
 # Contributor's Guide
 
 #### Where to start?
@@ -61,4 +65,4 @@ For the quality gurus and the testing geeks! Join the MOSIP testers group where 
 We're here to assist you every step of the way!
 
 * Join the [**Developer Mailing List**](https://groups.io/g/mosip-dev)**:** Stay up-to-date with the latest announcements, discussions, and support from the MOSIP developer community.&#x20;
-* Join Our Community Room via [![Gitter](https://badges.gitter.im/mosip-community/community.svg)](https://gitter.im/mosip-community/community?utm\_source=badge\&utm\_medium=badge\&utm\_campaign=pr-badge) : Connect with fellow community members, ask questions, and get support from experienced developers. It's a great place to collaborate and learn from others!
+* Join Our Community Room via [![Gitter](https://badges.gitter.im/mosip-community/community.svg)](https://gitter.im/mosip-community/community?utm_source=badge\&utm_medium=badge\&utm_campaign=pr-badge) : Connect with fellow community members, ask questions, and get support from experienced developers. It's a great place to collaborate and learn from others!
