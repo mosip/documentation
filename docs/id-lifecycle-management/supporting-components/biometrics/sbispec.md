@@ -1,7 +1,3 @@
----
-hidden: true
----
-
 # SBISpec
 
 ## Secure Biometrics Device Interface Specification
@@ -24,7 +20,11 @@ All devices that collect biometric data for SBI-reliant applications should oper
 
 ### Revision History
 
-\| Version | State | Date | Changes | | ------- | ------ | ------- | | draft.1 | Draft | 20-Oct-2022 | Initial Draft |
+
+
+| Version | State  | Date        | Changes        |
+| ------- | ------ | ----------- | -------------- |
+| draft.1 | Draft  | 20-Oct-2022 | Initial Draft  |
 
 ### Glossary of Terms
 
@@ -184,8 +184,6 @@ A digital device ID in SBI would be a signed JSON (RFC 7515) as follows:
   "dateTime": "Current datetime in ISO format"
 }
 ```
-
-
 
 Signed with the JSON Web Signature (RFC 7515) using the "Foundational Trust Module" Identity key, this data is the fundamental identity of the device. Every SBI-compliant device will need the foundational trust module.
 
@@ -1179,46 +1177,46 @@ Discovery will return the appId of the discovered items. Users will be given a c
 #### Device Discovery
 
 _Request_: io.sbi.device\
-&#xNAN;_&#x61;ction_: io.sbi.device\
-&#xNAN;_&#x64;ata_: no change\
-&#xNAN;_&#x74;ype_: application/json\
-&#xNAN;_&#x52;equest Schema_: No change in the data structure. The serialized request data as byte array is set in the intent extras with the key as “input”.\
-&#xNAN;_&#x52;esponse Schema_: No change in the data structure. The serialized response data (byte array) is set in the intent extras with the key as “response”.
+\&#xNAN;_action_: io.sbi.device\
+\&#xNAN;_data_: no change\
+\&#xNAN;_type_: application/json\
+\&#xNAN;_Request Schema_: No change in the data structure. The serialized request data as byte array is set in the intent extras with the key as “input”.\
+\&#xNAN;_Response Schema_: No change in the data structure. The serialized response data (byte array) is set in the intent extras with the key as “response”.
 
 _callbackId_ should be set to the appId, can not be empty in Android.
 
 #### Device Info
 
 _Request_: appId.Info\
-&#xNAN;_&#x61;ction_: appId.Info\
-&#xNAN;_&#x64;ata_: no change\
-&#xNAN;_&#x74;ype_: application/json\
-&#xNAN;_&#x52;equest Schema_: No change in the data structure. The serialized request data as a byte array is set in the intent extras with the key as “input”.\
-&#xNAN;_&#x52;esponse Schema_: No change in the data structure. The serialized response data as a byte array is set in the intent extras with the key as “response”.
+\&#xNAN;_action_: appId.Info\
+\&#xNAN;_data_: no change\
+\&#xNAN;_type_: application/json\
+\&#xNAN;_Request Schema_: No change in the data structure. The serialized request data as a byte array is set in the intent extras with the key as “input”.\
+\&#xNAN;_Response Schema_: No change in the data structure. The serialized response data as a byte array is set in the intent extras with the key as “response”.
 
 _deviceInfo_: _callbackId_ should be set to the appId, and can not be empty in Android.
 
 #### Capture
 
 _Request_: appId.Capture\
-&#xNAN;_&#x61;ction_: appId.Capture\
-&#xNAN;_&#x64;ata_: no change\
-&#xNAN;_&#x74;ype_: application/json\
-&#xNAN;_&#x66;lag_: FLAG\_GRANT\_READ\_URI\_PERMISSION\
-&#xNAN;_&#x52;equest Schema_: No change in the data structure. The serialized request data as a byte array is set in the intent extras with the key as “input”.\
-&#xNAN;_&#x52;esponse Schema_: No change in the data structure. The response content is set as content URI “content://authority/path/id” in the intent extras as a string with the key as “response”.
+\&#xNAN;_action_: appId.Capture\
+\&#xNAN;_data_: no change\
+\&#xNAN;_type_: application/json\
+\&#xNAN;_flag_: FLAG\_GRANT\_READ\_URI\_PERMISSION\
+\&#xNAN;_Request Schema_: No change in the data structure. The serialized request data as a byte array is set in the intent extras with the key as “input”.\
+\&#xNAN;_Response Schema_: No change in the data structure. The response content is set as content URI “content://authority/path/id” in the intent extras as a string with the key as “response”.
 
 URI must be invalidated right after the read.
 
 #### rCapture
 
 _Request_: appId.rCapture\
-&#xNAN;_&#x61;ction_: appId.rCapture\
-&#xNAN;_&#x64;ata_: no change\
-&#xNAN;_&#x74;ype_: application/json\
-&#xNAN;_&#x66;lag_: FLAG\_GRANT\_READ\_URI\_PERMISSION\
-&#xNAN;_&#x52;equest Schema_: No change in the data structure. The serialized request data as byte array is set in the intent extras with the key as “input”.\
-&#xNAN;_&#x52;esponse Schema_: No change in the data structure. The response content is set as content URI “content://authority/path/id” in the intent extras as a string with the key as “response”.
+\&#xNAN;_action_: appId.rCapture\
+\&#xNAN;_data_: no change\
+\&#xNAN;_type_: application/json\
+\&#xNAN;_flag_: FLAG\_GRANT\_READ\_URI\_PERMISSION\
+\&#xNAN;_Request Schema_: No change in the data structure. The serialized request data as byte array is set in the intent extras with the key as “input”.\
+\&#xNAN;_Response Schema_: No change in the data structure. The response content is set as content URI “content://authority/path/id” in the intent extras as a string with the key as “response”.
 
 #### match
 
