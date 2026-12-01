@@ -49,6 +49,7 @@
       * [Onboarding Form](develop/integration/relying-party/integrate-with-e-signet.md)
       * [Development and Integration with eSignet](develop/integration/relying-party/development-and-integration-with-esignet.md)
   * [API](develop/api.md)
+  * [es-api](develop/es-api.md)
 * [Interoperability](interoperability/README.md)
   * [MOSIP](interoperability/mosip.md)
   * [OpenCRVS](interoperability/opencrvs.md)
