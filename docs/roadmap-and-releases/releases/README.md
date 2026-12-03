@@ -11,6 +11,11 @@ icon: book-open
 
 ### Latest Releases
 
+**Version**: ID Repository v1.3.2
+
+* Date: 27 November, 2026
+* [Release Notes](id-repository-v1.3.2/)
+
 **Version**: ID Repository v1.2.3.1
 
 * Date: 12th November, 2026
@@ -20,11 +25,6 @@ icon: book-open
 
 * Date: 11th November, 2026
 * [Release Notes](android-registration-client-v1.2.0/)
-
-**Version**: ID Repository v1.3.2
-
-* Date: <mark style="color:red;">**Coming Soon!**</mark>
-* [Release Notes](id-repository-v1.3.2.md)
 
 **Version**: Resident Services v1.3.2
 

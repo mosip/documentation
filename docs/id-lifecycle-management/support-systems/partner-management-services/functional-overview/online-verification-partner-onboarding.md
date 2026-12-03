@@ -93,7 +93,7 @@ Onboarding is performed **entirely by the Partner Admin** through the PMS portal
 
 1. Go to **Partner Policy Linking** (dashboard card or from left side menu)
 
-<figure><img src="../../../../.gitbook/assets/Partner Admin - Policy Linking Home.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Partner Admin - Dashboard.png" alt=""><figcaption></figcaption></figure>
 
 2. Click ‘**Request Policy’** to submit a policy request for the selected **Online Verification Partner ID**. Once the Partner ID is selected, the **Policy Group** associated during partner creation is **auto-populated**, after which an applicable policy can be selected and submitted.
 
@@ -101,7 +101,7 @@ Onboarding is performed **entirely by the Partner Admin** through the PMS portal
 **Note:** For **OLV partners**, only **Data Share Policies** must be selected.The available policies are automatically filtered based on the Policy Group linked to the selected Partner ID.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Partner Admin - Policy Linking - List View (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Partner Admin - Policy Linking - List View.png" alt=""><figcaption></figcaption></figure>
 
 3. Requesting a policy for online verification partner involves 3 steps. To start with, add the policy Details: Select a required policy from the available list as per policy group linked to the partner and clicks “Save and Proceed“ to continue to next step.
 
@@ -109,7 +109,7 @@ Onboarding is performed **entirely by the Partner Admin** through the PMS portal
 **Note:** Online Verification Partner onboarding requires mandatory mapping of **Biometric Extractors** and **Credential Types** as part of the policy request workflow. To support this, two additional steps have been introduced in the policy request process for configuring these mappings.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Partner Admin - Request Policy (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Partner Admin - Request Policy.png" alt=""><figcaption></figcaption></figure>
 
 4. **Map Biometric Extractor Provider Configuration:** As second step partner admin will map a biometric extractor provider configuration to the policy selected in first step. During mapping biometric extractor configuration, choose modality and select a configuration from the list and click “Save and Proceed“ to continue to last step.
 
@@ -153,7 +153,7 @@ Onboarding is performed **entirely by the Partner Admin** through the PMS portal
 **Note:** Partner admin cannot approve any policy request that does not have credential type and biometric extractor provider configurations added.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Partner Admin - Policy Approval 2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/Partner Admin - Policy Approval 2.png" alt=""><figcaption></figcaption></figure>
 
 9. Clicking on the “Approve“ button completes the process and the status of the policy is changed to “Active“.
 

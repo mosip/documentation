@@ -4,21 +4,19 @@
 
 **Release Type:** Patch Release
 
-**Release Date:** <mark style="color:red;">**Coming Soon!**</mark>
+**Release Date:** 27th November, 2026
 
 ### Overview
 
-This release addresses an issue in the ID Repository where anonymous profile data was stored as null in the database. The fix ensures that anonymous profile data is correctly populated in [ID Repository](../../id-lifecycle-management/identity-issuance/id-repository/), improving the reliability and consistency of data storage.
+This release addresses an issue in the ID Repository where anonymous profile data was stored as null in the database. The fix ensures that anonymous profile data is correctly populated in [ID Repository](../../../id-lifecycle-management/identity-issuance/id-repository/), improving the reliability and consistency of data storage.
 
-The release also includes fixes for configuration issues in the `Config-Server`, including missing private repository configuration and empty environment `ConfigMaps` when the multiple repository option is disabled. Additionally, deployment failures and documentation inconsistencies in k8s-infra for versions **1.2.1.0** and **1.2.1.1** have been addressed.&#x20;
+The release also includes fixes for configuration issues in the `Config-Server`, including missing private repository configuration and empty environment `ConfigMaps` when the multiple repository option is disabled. Additionally, deployment failures and documentation inconsistencies in k8s-infra for versions **1.2.1.0** and **1.2.1.1** have been addressed.
 
 ### Major Highlights/ Features
 
 * **Anonymous Profile Data Fix:** Ensures that anonymous profile data is correctly stored in IDRepo.
 * **Config Server Configuration Fixes:** Resolves issues related to missing private repository configuration and empty environment ConfigMaps during installation.
 * **Infrastructure Deployment Fixes:** Addresses deployment failures and documentation mismatches in k8s-infrafor versions **1.2.1.0** and **1.2.1.1**.
-
-
 
 {% hint style="info" %}
 #### Note
@@ -32,11 +30,11 @@ For countries and community users with affected anonymous profile records, we wi
 
 ### Repositories Released
 
-| Repository    | Tags     |
-| ------------- | -------- |
-| ID Repository | v1.3.2   |
-| Commons       | v1.3.2   |
-| k8s-infra     | v1.2.1.4 |
+| Repository    | Tags                                                         |
+| ------------- | ------------------------------------------------------------ |
+| ID Repository | [v1.3.2](https://github.com/mosip/id-repository/tree/v1.3.2) |
+| Commons       | [v1.3.2](https://github.com/mosip/commons/tree/v1.3.2)       |
+| k8s-infra     | [v1.2.1.4](https://github.com/mosip/k8s-infra/tree/v1.2.1.3) |
 
 ### Compatible Platform/Module
 
@@ -51,4 +49,4 @@ The following table outlines the tested and certified compatibility of Identity 
 
 * [Feature Documentation - Anonymous Profiling Support](https://docs.mosip.io/1.2.0/id-lifecycle-management/support-systems/reporting/anonymous-profiling-support)
 * [Feature Documentation - ID Repository](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-issuance/id-repository)
-* QA Report
+* [QA Report](test-report.md)
