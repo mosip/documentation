@@ -12,7 +12,7 @@ layout:
   description:
     visible: true
   tableOfContents:
-    visible: false
+    visible: true
   outline:
     visible: false
   pagination:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# eSignet
+# Home
 
 ### What is eSignet?
 
