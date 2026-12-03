@@ -1,4 +1,15 @@
 # Table of contents
 
 * [eSignet](README.md)
-* [Welcome](welcome.md)
+  * [Home eSignet 2.x](https://app.gitbook.com/o/-M1FyzBr-VmticWYm8QI/s/GLWCTe02ubJM6M7TcHlg/)
+  * [Features](https://app.gitbook.com/s/GLWCTe02ubJM6M7TcHlg/readme/features)
+  * [Developer Guide](https://app.gitbook.com/s/GLWCTe02ubJM6M7TcHlg/develop)
+  * [Try It Out](https://app.gitbook.com/s/GLWCTe02ubJM6M7TcHlg/local-deployment/try-it-out)
+  * [Deploy](https://app.gitbook.com/s/GLWCTe02ubJM6M7TcHlg/build-and-deploy)
+  * [Roadmap](https://app.gitbook.com/s/GLWCTe02ubJM6M7TcHlg/roadmap-and-releases/roadmap)
+  * [eSignet 1.x](https://app.gitbook.com/o/-M1FyzBr-VmticWYm8QI/s/ylzvZHp30DQ3rNCClELV/)
+  * [Features](https://app.gitbook.com/s/ylzvZHp30DQ3rNCClELV/esignet-authentication/features)
+  * [Developer Guide](https://app.gitbook.com/s/ylzvZHp30DQ3rNCClELV/esignet-authentication/develop)
+  * [Try It Out](https://app.gitbook.com/s/ylzvZHp30DQ3rNCClELV/esignet-authentication/test/try-it-out)
+  * [Deploy](https://app.gitbook.com/s/ylzvZHp30DQ3rNCClELV/build-and-deploy)
+  * [Roadmap](https://app.gitbook.com/s/ylzvZHp30DQ3rNCClELV/roadmap-and-releases/roadmap)
