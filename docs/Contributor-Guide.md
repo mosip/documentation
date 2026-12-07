@@ -62,7 +62,5 @@ For the quality gurus and the testing geeks! Join the MOSIP testers group where 
 
 #### Getting in touch
 
-We're here to assist you every step of the way!
+To connect with the MOSIP community, ask questions, or report issues, visit our <a href="https://docs.mosip.io/1.2.0/general/contact-us" target="_blank">Contact Us</a> page.
 
-* Join the [**Developer Mailing List**](https://groups.io/g/mosip-dev)**:** Stay up-to-date with the latest announcements, discussions, and support from the MOSIP developer community.&#x20;
-* Join Our Community Room via [![Gitter](https://badges.gitter.im/mosip-community/community.svg)](https://gitter.im/mosip-community/community?utm_source=badge\&utm_medium=badge\&utm_campaign=pr-badge) : Connect with fellow community members, ask questions, and get support from experienced developers. It's a great place to collaborate and learn from others!
