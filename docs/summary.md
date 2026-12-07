@@ -338,6 +338,7 @@
 * [Community](community/README.md)
   * [Contributors](community/contributions.md)
   * [Code of Conduct](community/code-of-conduct.md)
+  * [Contributor's Guide](community/contributors-guide.md)
   * [Documentation Credits](community/documentation-credits.md)
 * [Initiatives](initiatives/README.md)
   * [MOSIP Decode](initiatives/decode/README.md)
