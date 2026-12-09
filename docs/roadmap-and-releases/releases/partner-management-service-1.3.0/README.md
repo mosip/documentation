@@ -6,7 +6,7 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-Partner Management System (PMS) Revamp [1.3.0](https://github.com/mosip/partner-management-services/tree/v1.3.0) introduces support for onboarding a new partner type and includes enhancements to multiple APIs, Biometric Extractor Provider configuration, and partner certificate expiry notifications.&#x20;
+Partner Management System (PMS) Revamp [1.3.0](https://github.com/mosip/partner-management-services/tree/v1.3.0) introduces support for onboarding a new partner type and includes enhancements to multiple APIs, Biometric Extractor Provider configuration, and partner certificate expiry notifications.
 
 ### Key Features & Enhancements
 
@@ -135,7 +135,7 @@ Below properties are updated in mosip-config for PMS:
 1. `mosip.pms.required.roles=PARTNER_ADMIN`
 2. `mosip.pms.required.roles.internalservices=CREDENTIAL_REQUEST`
 
-For a comprehensive view of all configuration properties in mosip-config, please [refer here](https://github.com/mosip/mosip-config/blob/master/partner-management-default.properties).
+For a comprehensive view of all configuration properties in mosip-config, please [refer here](https://github.com/mosip/mosip-config/blob/v1.3.2/partner-management-default.properties).
 
 ## Learn More <a href="#learn-more" id="learn-more"></a>
 
