@@ -1,7 +1,3 @@
----
-hidden: true
----
-
 # Roadmap 2027 & Beyond
 
 Here we present the product roadmap for **MOSIP** Identity for the calendar year 2027 and our strategic horizon forward.
