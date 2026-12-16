@@ -26,7 +26,7 @@
         * [Try It Yourself](local-deployment/try-it-out/end-user-guide/patient-registration-portal/try-it-yourself.md)
 * [Roadmap and Releases](roadmap-and-releases/README.md)
   * [Roadmap](roadmap-and-releases/roadmap/README.md)
-    * [Roadmap 2027 and Beyond](roadmap-and-releases/roadmap/roadmap-2027-and-beyond.md)
+    * [Roadmap 2027 & Beyond](roadmap-and-releases/roadmap/roadmap-2027-and-beyond.md)
     * [Roadmap 2026](roadmap-and-releases/roadmap/roadmap-2026.md)
   * [Releases](roadmap-and-releases/versions/README.md)
     * [v2.0.0](roadmap-and-releases/versions/v2.0.0/README.md)
