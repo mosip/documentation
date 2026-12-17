@@ -8,9 +8,11 @@ Here we present the eSignet product roadmap for 2027 and our strategic horizon f
 
 <summary><strong>Vision</strong></summary>
 
-In 2027, eSignet will continue to evolve and mature, making trusted digital access simpler, more inclusive, more flexible and thereby bringing it closer to people and the services they rely on.
+Building on the general-availability release of eSignet Go 2.x.x, the '2027 and beyond' roadmap advances eSignet towards a more adaptable and connected authentication ecosystem. It seeks to broaden how people establish trust and access digital services, while enabling service providers to support diverse user needs through secure, standards-based mechanisms.
 
-eSignet's plan for '2027 and Beyond' builds on top of the **eSignet Go 2.x.x** general-availability release — carrying forward everything the Java version proved, on the leaner stack described under Tech Stack — and builds from there: Face and Passkey Authentication alongside today’s PIN, OTP, and biometric options, wallet-based login through OpenID4VP, decoupled sign-in via CIBA, and eventually user-level MFA and single sign-on across “super app” ecosystems. Each milestone ships as its own release, one step at a time toward a more flexible, more capable eSignet.
+The roadmap encompasses face and passkey authentication, wallet-based login through OpenID4VP, and decoupled authentication through CIBA, and together, these capabilities will expand authentication choices across methods and devices and support the use of digital credentials.
+
+On the same journey, user-level multi-factor authentication and single sign-on across super-app ecosystems are envisaged to further strengthen account protection and provide a more continuous experience across services.
 
 </details>
 
