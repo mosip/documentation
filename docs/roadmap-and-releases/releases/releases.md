@@ -4,26 +4,11 @@ hidden: true
 
 # Releases
 
-## How to read this
-
-## V1
-
-* 
-* 
-**Kind of update**
-
-* **Platform module:** a repository that ships in platform releases, released on its own between them.
-* **Separate module:** a module with its own release line, such as Android Registration Client or Partner Management System.
-* **Tooling:** test or deployment tooling, such as API Test Commons, DSL or Infra.
-
-
-## V2
-
 ### How to read this
 
 Each platform card brings together information about a platform release and other releases published around it.
 
-* **Prerelease:** Earlier beta or release candidate versions of the platform release.
+* **Prerelease:** Beta and release candidate versions made available before the final platform release. They let adopters explore and test changes as the release takes shape. They are listed here for reference; they are not separate final platform releases or required steps for adopting the final version.
 * **Included in This Release:** [**You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.] -- Repository versions listed in the platform release notes. Where available, compatible modules are listed separately. 
 * **Updates After This Release:** **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**. It lists everything released separately since then, until the next platform release.
  -- Component and tooling releases published from this platform release date until the next platform release. For the latest platform release, this tab lists releases published since its release date.
