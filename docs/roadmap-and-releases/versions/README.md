@@ -10,6 +10,16 @@ description: Please refer below for all the latest release details ✨
 * **Date:** 19th May, 2026
 * [**Release Notes**](v1.8.0/)
 
+{% hint style="info" %}
+**Note:** Following version 1.8.0, eSignet moves to the 2.x release line. See [Releases](https://app.gitbook.com/s/GLWCTe02ubJM6M7TcHlg/roadmap-and-releases/versions "mention") for details.
+{% endhint %}
+
+## Version: 1.7.1
+
+* **Name**: eSignet
+* **Date**: 19th December, 2025
+* [**Release Notes**](v1.7.1/)
+
 ## Version: 1.7.0
 
 * **Name**: eSignet
