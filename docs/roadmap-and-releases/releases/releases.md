@@ -4,32 +4,26 @@ hidden: true
 
 # Releases
 
-{% tabs %}
-{% tab title="## How to read this 'Release Home'" icon="flask" %}
+<details>
 
-## How to read this 'Release Home'
+<summary><strong>How to read this 'Releases Home Page'</strong></summary>
+
+### How to read this 'Releases Home Page'
 
 Each platform card brings together information about a platform release and other releases published around it.
 
 * **Prerelease:** Beta and release candidate versions made available before the final platform release. They let adopters explore and test changes as the release takes shape. They are listed here for reference; they are not separate final platform releases or required steps for adopting the final version.
-
-* **Included in This Release:** [**You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.] -- Repository versions listed in the platform release notes. Where available, compatible modules are listed separately.
-
-* **Updates After This Release:** **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**. It lists everything released separately since then, until the next platform release.
- -- Component and tooling releases published from this platform release date until the next platform release. For the latest platform release, this tab lists releases published since its release date.
-
+* **Included in This Release:** **You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.
+* **Updates After This Release:** **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**.
   * The **Updates After This Release** tab groups releases by date. A listing does not, by itself, mean that the release is included in or compatible with that platform version, or that you need to adopt it. Check the linked release notes and upgrade guidance for your setup.
-
-    * Kind of update: The **Kind** column helps you identify what was released:
-
-        * **Platform module:** An update to a part of MOSIP that also appears in platform releases.
-        * **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
-        * **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
+    * **Kind of update**: The **Kind** column helps you identify what was released:
+      * **Platform module:** An update to a part of MOSIP that also appears in platform releases.
+      * **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
+      * **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
 
 Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
 
-{% endtab %}
-{% endtabs %}
+</details>
 
 
 
@@ -91,7 +85,6 @@ Performance, stability and resource optimisation across the Registration Process
 | ----------- | ------------------------------------------------------- | -------------------------------------------------- | --------------- | ------------------------------------------------------------------------ |
 | 28 Sep 2026 | [Resident Services v1.3.2](resident-services-v1.3.2.md) | <mark style="background-color:green;">Patch</mark> | Platform module | Fixes OTP handling in the API test rig and adds 43 automated test cases. |
 {% endtab %}
-
 {% endtabs %}
 
 ***
@@ -191,7 +184,6 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 | 22 Jan 2026 | [ID Authentication & Resident 1.2.1.3](id-authentication-1.2.1.3-and-resident-1.2.1.3.md)                             | <mark style="background-color:green;">Patch</mark>  | Platform module |                                                                                         | Fixes to the Resident and ID Authentication automation scripts for Infra 0.1.0.             |
 | 22 Jan 2026 | [API Test Commons v1.3.6](api-test-commons-releases/v1.3.6.md)                                                        | <mark style="background-color:green;">Patch</mark>  | Tooling         |                                                                                         | Fixes a configuration issue found after v1.3.5.                                             |
 {% endtab %}
-
 {% endtabs %}
 
 ***
@@ -426,7 +418,6 @@ Brings together everything released in beta, including the upgrade to V3 archite
 {% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}
 No separate component releases between 1.2.0.1 and 1.2.0.2 (19 Mar 2024 – 4 Apr 2024).
 {% endtab %}
-
 {% endtabs %}
 
 ***
@@ -500,179 +491,3 @@ N/A
 {% endtabs %}
 
 ***
-
-
-
-<!-- Hiding temporarily
-
-Rewrite:
-
-Latest releases at the top. Platform releases are consolidation milestones. Component releases are independent updates, listed under the platform release they follow. See the [versioning policy](versioning-policy.md) for how releases are named.
-
-<i class="fa-layer-group">:layer-group:</i> **Platform release**: consolidated platform version <i class="fa-cube">:cube:</i> **Component release**: individual or grouped component update <i class="fa-flask">:flask:</i> **Pre-release**: beta or release candidate of a platform release
-
-
-
-**Example**
-
-<details>
-
-<summary>Updates after this release (17) · until v1.2.1.1 · 26 Dec 2025 – 22 Sep 2026</summary>
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**API Test Commons v1.7.0**](api-test-commons-releases/v1.7.0.md) · 21 Sep 2026 · Tooling
-
-Dynamic ID-schema handling, OTP/SMTP listener reliability and report masking improvements.
-{% endhint %}
-
-{% hint style="success" icon="puzzle-piece-simple" %}
-[**Partner Management System 1.2.2.4**](partner-management-system-1.2.2.4-patch/) · 2 Sep 2026 · <mark style="background-color:green;">Patch</mark> · Separate module
-
-Stronger automation tests, simpler database upgrade and rollback scripts, SonarCloud fixes.
-{% endhint %}
-
-{% hint style="success" icon="puzzle-piece-simple" %}
-[**Android Registration Client v1.1.1**](android-registration-client-v1.1.1/) · 28 Jul 2026 · <mark style="background-color:green;">Patch</mark> · Separate module
-
-Code quality, security configuration and maintainability fixes.
-{% endhint %}
-
-{% hint style="success" icon="puzzle-piece-simple" %}
-[**Android Registration Client v1.1.0**](android-registration-client-v1.1.0/) · 5 Jun 2026 · <mark style="background-color:blue;">Minor</mark> · Separate module
-
-Java 21 support, security hardening and interoperability improvements.
-{% endhint %}
-
-{% hint style="info" icon="cube" %}
-[**MOSIP Component Release (15 repos) v1.3.1**](mosip-component-release-v1.3.1.md) · 28 May 2026 · <mark style="background-color:green;">Patch</mark> · Platform module
-
-Corrects invalid licence folder paths across multiple repositories.
-
-Next platform release (v1.2.1.1) ships v1.3.2 of 5 of the 15: audit-manager, khazana, mosip-data, websub, artifactory-ref-impl.
-{% endhint %}
-
-{% hint style="success" icon="puzzle-piece-simple" %}
-[**Partner Management System Revamp 1.3.0-beta.5**](partner-management-system-revamp-1.3.0-beta.5/) · 20 May 2026 · <mark style="background-color:orange;">Beta</mark> · Separate module
-
-Onboarding for Credential and Manual Adjudication partners; DataShare policy validation.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**API Test Commons v1.6.0**](api-test-commons-releases/v1.6.0.md) · 20 May 2026 · Tooling
-
-Authentication handling, DSL request and response logging, configuration clean-up.
-{% endhint %}
-
-{% hint style="info" icon="cube" %}
-[**Registration Processor & ID Repository 1.2.1.3 & 1.2.3.0**](registration-processor-1.2.1.3-and-id-repository-1.2.3.0/) · 22 Apr 2026 · <mark style="background-color:purple;">Major</mark> · Platform module
-
-Fixes email handles with underscores and tightens biometric-update validation.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**DSL Orchestrator & Packet Creator v1.2.2.0**](v1.2.2.0-dsl.md) · 20 Apr 2026 · <mark style="background-color:blue;">Minor</mark> · Tooling
-
-DSL release for environments running on Java 11.
-{% endhint %}
-
-{% hint style="success" icon="puzzle-piece-simple" %}
-[**Android Registration Client v1.0.1**](android-registration-client-v1.0.1/) · 10 Apr 2026 · Separate module
-
-Less hard-coded configuration, fuller audit logging and security improvements.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**DSL Orchestrator & Packet Creator v1.4.0**](v1.4.0-dsl.md) · 25 Mar 2026 · <mark style="background-color:blue;">Minor</mark> · Tooling
-
-Wider test coverage, better reporting and more reliable execution.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**API Test Commons v1.5.0**](api-test-commons-releases/v1.5.0.md) · 25 Mar 2026 · Tooling
-
-Test data generation, authentication utilities and security handling.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**Infra (Rapid Deployment) 0.2.0**](0.2.0-infra.md) · 24 Mar 2026 · <mark style="background-color:blue;">Minor</mark> · Tooling
-
-Adds eSignet 1.4.2 integration to the rapid deployment model.
-
-Next platform release (v1.2.1.1) ships infra v0.3.1.
-{% endhint %}
-
-{% hint style="success" icon="puzzle-piece-simple" %}
-[**Partner Management System Revamp 1.3.0-beta.4**](partner-management-system-revamp-1.3.0-beta.4/) · 4 Feb 2026 · <mark style="background-color:orange;">Beta</mark> · Separate module
-
-ABIS partner type, simpler admin onboarding, OIDC client options and notifications.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**Infra (Rapid Deployment) 0.1.0**](0.1.0-infra.md) · 22 Jan 2026 · Tooling
-
-Stability and configuration fixes, expanded deployment documentation.
-
-Next platform release (v1.2.1.1) ships infra v0.3.1.
-{% endhint %}
-
-{% hint style="info" icon="cube" %}
-[**ID Authentication & Resident 1.2.1.3**](id-authentication-1.2.1.3-and-resident-1.2.1.3.md) · 22 Jan 2026 · <mark style="background-color:green;">Patch</mark> · Platform module
-
-Fixes to the Resident and ID Authentication automation scripts for Infra 0.1.0.
-{% endhint %}
-
-{% hint style="warning" icon="screwdriver-wrench" %}
-[**API Test Commons v1.3.6**](api-test-commons-releases/v1.3.6.md) · 22 Jan 2026 · <mark style="background-color:green;">Patch</mark> · Tooling
-
-Fixes a configuration issue found after v1.3.5.
-{% endhint %}
-
-</details>
-
-<details>
-
-<summary>Pre-releases (4)</summary>
-
-{% hint style="info" icon="flask" %}
-[**1.2.1.0-beta.1 Part 4**](1.2.1.0-beta.1-part-4/) · 10 Jul 2025 · Pre-release
-{% endhint %}
-
-{% hint style="info" icon="flask" %}
-[**1.2.1.0-beta.1 Part 3**](1.2.1.0-beta.1-part-3.md) · 18 Mar 2025 · Pre-release
-{% endhint %}
-
-{% hint style="info" icon="flask" %}
-[**1.2.1.0-beta.1 Part 2**](1.2.1.0-beta.1-part-2/) · 16 Dec 2024 · Pre-release
-{% endhint %}
-
-{% hint style="info" icon="flask" %}
-[**1.2.1.0-beta.1 Part 1**](1.3.0-beta.1-mock-service-and-converters.md) · 26 Nov 2024 · Pre-release
-{% endhint %}
-
-</details>
-
-
-## Old
-
-
-## Release history: proposed approach with coloured cards
-
-{% hint style="warning" %}
-Draft for review. The same content as the proposed approach with expandables above, with each update shown as a coloured card in place of a table row. The **Kind** and **next platform release** notes are drafts to be confirmed.
-{% endhint %}
-
-**How to read this**
-
-* **You adopt consolidated platform releases only:** read the platform cards and open **Included in this release**. You can skip the other expandables.
-* **You also adopt updates between platform releases:** find the platform release you run and open **Updates after this release**. It lists everything released separately since then, until the next platform release.
-
-**Kind of update, shown by card colour**
-
-* <mark style="background-color:blue;">Blue</mark> **Platform module:** a repository that ships in platform releases, released on its own between them.
-* <mark style="background-color:green;">Green</mark> **Separate module:** a module with its own release line, such as Android Registration Client or Partner Management System.
-* <mark style="background-color:orange;">Orange</mark> **Tooling:** test or deployment tooling, such as API Test Commons, DSL or Infra.
-* <mark style="background-color:red;">Red</mark> **Critical patch:** reserved; no release is marked critical yet.
-
-
-
--->
