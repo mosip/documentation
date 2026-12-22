@@ -6,11 +6,13 @@ hidden: true
 
 <details>
 
-<summary><strong>How to read this 'Releases Home Page'</strong></summary>
+<summary><strong>How should you read this 'Releases Home Page'</strong></summary>
 
 ### How to read this 'Releases Home Page'
 
 Each platform card brings together information about a platform release and other releases published around it.
+
+<figure><img src="../../.gitbook/assets/releases.png" alt=""><figcaption></figcaption></figure>
 
 * **Prerelease:** Beta and release candidate versions made available before the final platform release. They let adopters explore and test changes as the release takes shape. They are listed here for reference; they are not separate final platform releases or required steps for adopting the final version.
 * **Included in This Release:** **You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.
@@ -20,8 +22,7 @@ Each platform card brings together information about a platform release and othe
       * **Platform module:** An update to a part of MOSIP that also appears in platform releases.
       * **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
       * **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
-
-Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
+      * **Note**: Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
 
 </details>
 
