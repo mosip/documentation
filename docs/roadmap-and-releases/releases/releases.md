@@ -4,26 +4,33 @@ hidden: true
 
 # Releases
 
-### How to read this
+{% tabs %}
+{% tab title="## How to read this 'Release Home'" icon="flask" %}
+
+## How to read this 'Release Home'
 
 Each platform card brings together information about a platform release and other releases published around it.
 
 * **Prerelease:** Beta and release candidate versions made available before the final platform release. They let adopters explore and test changes as the release takes shape. They are listed here for reference; they are not separate final platform releases or required steps for adopting the final version.
-* **Included in This Release:** [**You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.] -- Repository versions listed in the platform release notes. Where available, compatible modules are listed separately. 
+
+* **Included in This Release:** [**You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.] -- Repository versions listed in the platform release notes. Where available, compatible modules are listed separately.
+
 * **Updates After This Release:** **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**. It lists everything released separately since then, until the next platform release.
  -- Component and tooling releases published from this platform release date until the next platform release. For the latest platform release, this tab lists releases published since its release date.
 
-The **Updates After This Release** tab groups releases by date. A listing does not, by itself, mean that the release is included in or compatible with that platform version, or that you need to adopt it. Check the linked release notes and upgrade guidance for your setup.
+  * The **Updates After This Release** tab groups releases by date. A listing does not, by itself, mean that the release is included in or compatible with that platform version, or that you need to adopt it. Check the linked release notes and upgrade guidance for your setup.
 
-### Kind of update
+    * Kind of update: The **Kind** column helps you identify what was released:
 
-The **Kind** column helps you identify what was released:
-
-* **Platform module:** An update to a part of MOSIP that also appears in platform releases.
-* **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
-* **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
+        * **Platform module:** An update to a part of MOSIP that also appears in platform releases.
+        * **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
+        * **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
 
 Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
+
+{% endtab %}
+{% endtabs %}
+
 
 
 {% hint style="info" icon="layer-group" %}
@@ -496,30 +503,14 @@ N/A
 
 
 
+<!-- Hiding temporarily
 
+Rewrite:
 
-***
+Latest releases at the top. Platform releases are consolidation milestones. Component releases are independent updates, listed under the platform release they follow. See the [versioning policy](versioning-policy.md) for how releases are named.
 
-## Release history: proposed approach with coloured cards
+<i class="fa-layer-group">:layer-group:</i> **Platform release**: consolidated platform version <i class="fa-cube">:cube:</i> **Component release**: individual or grouped component update <i class="fa-flask">:flask:</i> **Pre-release**: beta or release candidate of a platform release
 
-{% hint style="warning" %}
-Draft for review. The same content as the proposed approach with expandables above, with each update shown as a coloured card in place of a table row. The **Kind** and **next platform release** notes are drafts to be confirmed.
-{% endhint %}
-
-**How to read this**
-
-* **You adopt consolidated platform releases only:** read the platform cards and open **Included in this release**. You can skip the other expandables.
-* **You also adopt updates between platform releases:** find the platform release you run and open **Updates after this release**. It lists everything released separately since then, until the next platform release.
-
-**Kind of update, shown by card colour**
-
-* <mark style="background-color:blue;">Blue</mark> **Platform module:** a repository that ships in platform releases, released on its own between them.
-* <mark style="background-color:green;">Green</mark> **Separate module:** a module with its own release line, such as Android Registration Client or Partner Management System.
-* <mark style="background-color:orange;">Orange</mark> **Tooling:** test or deployment tooling, such as API Test Commons, DSL or Infra.
-* <mark style="background-color:red;">Red</mark> **Critical patch:** reserved; no release is marked critical yet.
-
-
-<!-- Not to consider now
 
 
 **Example**
@@ -661,19 +652,27 @@ Fixes a configuration issue found after v1.3.5.
 </details>
 
 
--->
+## Old
 
 
+## Release history: proposed approach with coloured cards
 
+{% hint style="warning" %}
+Draft for review. The same content as the proposed approach with expandables above, with each update shown as a coloured card in place of a table row. The **Kind** and **next platform release** notes are drafts to be confirmed.
+{% endhint %}
 
----
+**How to read this**
 
+* **You adopt consolidated platform releases only:** read the platform cards and open **Included in this release**. You can skip the other expandables.
+* **You also adopt updates between platform releases:** find the platform release you run and open **Updates after this release**. It lists everything released separately since then, until the next platform release.
 
-<!-- Rewrite 
+**Kind of update, shown by card colour**
 
-Latest releases at the top. Platform releases are consolidation milestones. Component releases are independent updates, listed under the platform release they follow. See the [versioning policy](versioning-policy.md) for how releases are named.
+* <mark style="background-color:blue;">Blue</mark> **Platform module:** a repository that ships in platform releases, released on its own between them.
+* <mark style="background-color:green;">Green</mark> **Separate module:** a module with its own release line, such as Android Registration Client or Partner Management System.
+* <mark style="background-color:orange;">Orange</mark> **Tooling:** test or deployment tooling, such as API Test Commons, DSL or Infra.
+* <mark style="background-color:red;">Red</mark> **Critical patch:** reserved; no release is marked critical yet.
 
-<i class="fa-layer-group">:layer-group:</i> **Platform release**: consolidated platform version <i class="fa-cube">:cube:</i> **Component release**: individual or grouped component update <i class="fa-flask">:flask:</i> **Pre-release**: beta or release candidate of a platform release
 
 
 -->
