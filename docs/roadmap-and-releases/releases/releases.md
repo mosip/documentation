@@ -4,23 +4,12 @@ hidden: true
 
 # Releases
 
-## Release history
+## How to read this
 
-Latest releases at the top. Platform releases are consolidation milestones. Component releases are independent updates, listed under the platform release they follow. See the [versioning policy](versioning-policy.md) for how releases are named.
+## V1
 
-<i class="fa-layer-group">:layer-group:</i> **Platform release**: consolidated platform version <i class="fa-cube">:cube:</i> **Component release**: individual or grouped component update <i class="fa-flask">:flask:</i> **Pre-release**: beta or release candidate of a platform release
-
-## Release history: proposed approach
-
-{% hint style="warning" %}
-Draft for review. This section shows the same releases as above, regrouped by how a deployment adopts them. The **Kind** and **Next platform release ships** columns are drafts to be confirmed.
-{% endhint %}
-
-**How to read this**
-
-* **You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.
-* **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**. It lists everything released separately since then, until the next platform release.
-
+* 
+* 
 **Kind of update**
 
 * **Platform module:** a repository that ships in platform releases, released on its own between them.
@@ -28,7 +17,28 @@ Draft for review. This section shows the same releases as above, regrouped by ho
 * **Tooling:** test or deployment tooling, such as API Test Commons, DSL or Infra.
 
 
+## V2
 
+### How to read this
+
+Each platform card brings together information about a platform release and other releases published around it.
+
+* **Prerelease:** Earlier beta or release candidate versions of the platform release.
+* **Included in This Release:** [**You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.] -- Repository versions listed in the platform release notes. Where available, compatible modules are listed separately. 
+* **Updates After This Release:** **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**. It lists everything released separately since then, until the next platform release.
+ -- Component and tooling releases published from this platform release date until the next platform release. For the latest platform release, this tab lists releases published since its release date.
+
+The **Updates After This Release** tab groups releases by date. A listing does not, by itself, mean that the release is included in or compatible with that platform version, or that you need to adopt it. Check the linked release notes and upgrade guidance for your setup.
+
+### Kind of update
+
+The **Kind** column helps you identify what was released:
+
+* **Platform module:** An update to a part of MOSIP that also appears in platform releases.
+* **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
+* **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
+
+Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
 
 
 {% hint style="info" icon="layer-group" %}
@@ -524,6 +534,8 @@ Draft for review. The same content as the proposed approach with expandables abo
 * <mark style="background-color:red;">Red</mark> **Critical patch:** reserved; no release is marked critical yet.
 
 
+<!-- Not to consider now
+
 
 **Example**
 
@@ -662,3 +674,21 @@ Fixes a configuration issue found after v1.3.5.
 {% endhint %}
 
 </details>
+
+
+-->
+
+
+
+
+---
+
+
+<!-- Rewrite 
+
+Latest releases at the top. Platform releases are consolidation milestones. Component releases are independent updates, listed under the platform release they follow. See the [versioning policy](versioning-policy.md) for how releases are named.
+
+<i class="fa-layer-group">:layer-group:</i> **Platform release**: consolidated platform version <i class="fa-cube">:cube:</i> **Component release**: individual or grouped component update <i class="fa-flask">:flask:</i> **Pre-release**: beta or release candidate of a platform release
+
+
+-->
