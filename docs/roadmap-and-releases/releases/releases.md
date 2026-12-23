@@ -12,17 +12,22 @@ hidden: true
 
 Each platform card brings together information about a platform release and other releases published around it.
 
-<figure><img src="../../.gitbook/assets/releases.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/releases-segregation.png" alt=""><figcaption></figcaption></figure>
 
 * **Prerelease:** Beta and release candidate versions made available before the final platform release. They let adopters explore and test changes as the release takes shape. They are listed here for reference; they are not separate final platform releases or required steps for adopting the final version.
-* **Included in This Release:** **You adopt consolidated platform releases only:** read the platform cards and the **Included in This Release** tab. You can skip the other tabs.
-* **Updates After This Release:** **You also adopt updates between platform releases:** find the platform release you run and open **Updates After This Release**.
-  * The **Updates After This Release** tab groups releases by date. A listing does not, by itself, mean that the release is included in or compatible with that platform version, or that you need to adopt it. Check the linked release notes and upgrade guidance for your setup.
-    * **Kind of update**: The **Kind** column helps you identify what was released:
-      * **Platform module:** An update to a part of MOSIP that also appears in platform releases.
-      * **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
-      * **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
-      * **Note**: Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
+* **Included in This Release:** View the repository versions listed for the platform release.
+* **Updates After This Release:** View separately released updates to platform modules.
+* **Products & tools:** View releases of separate modules and tools, such as Android Registration Client, Partner Management System, DSL, and Infra.
+
+The last two tabs group releases by date: from the platform release date until the next platform release, or since the release date for the latest platform. A listing does not, by itself, mean that a release is included in or compatible with that platform version, or that you need to adopt it. Check the linked release notes and upgrade guidance for your setup.
+
+**Kind of update**: The **Kind** column helps you identify what was released:
+
+* **Platform module:** An update to a part of MOSIP that also appears in platform releases.
+* **Separate module:** A module with its own release line, such as Android Registration Client or Partner Management System.
+* **Tooling:** Tools for testing or deploying MOSIP, such as API Test Commons, DSL, or Infra.
+
+**Note**: Where shown, **Next platform release ships** identifies versions listed in the next platform release. These may differ from the versions in the separately published release.
 
 </details>
 
@@ -85,6 +90,12 @@ Performance, stability and resource optimisation across the Registration Process
 | Date        | Release                                                 | Type                                               | Kind            | Description                                                              |
 | ----------- | ------------------------------------------------------- | -------------------------------------------------- | --------------- | ------------------------------------------------------------------------ |
 | 28 Sep 2026 | [Resident Services v1.3.2](resident-services-v1.3.2.md) | <mark style="background-color:green;">Patch</mark> | Platform module | Fixes OTP handling in the API test rig and adds 43 automated test cases. |
+{% endtab %}
+
+{% tab title="Products & tools (0)" icon="screwdriver-wrench" %}
+**Released separately after v1.2.1.1 (0 releases) · 23 Sep 2026 – Present**
+
+No product or tooling releases recorded for this period.
 {% endtab %}
 {% endtabs %}
 
@@ -162,8 +173,18 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 | mosip-automation-tests     | [v1.3.0](https://github.com/mosip/mosip-automation-tests/tree/release-1.3.x)   |
 {% endtab %}
 
-{% tab title="Updates After This Release (17)" icon="puzzle-piece-simple" %}
-**Released separately after v1.2.1.0 and before v1.2.1.1 (17 releases) · 26 Dec 2025 – 22 Sep 2026**
+{% tab title="Updates After This Release (3)" icon="puzzle-piece-simple" %}
+**Released separately after v1.2.1.0 and before v1.2.1.1 (3 releases) · 26 Dec 2025 – 22 Sep 2026**
+
+| Date        | Release                                                                                                               | Type                                                | Kind            | Next platform release (v1.2.1.1) ships                                                  | Description                                                                                 |
+| ----------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | --------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| 28 May 2026 | [MOSIP Component Release (15 repos) v1.3.1](mosip-component-release-v1.3.1.md)                                        | <mark style="background-color:green;">Patch</mark>  | Platform module | v1.3.2 of 5 of the 15: audit-manager, khazana, mosip-data, websub, artifactory-ref-impl | Corrects invalid licence folder paths across multiple repositories.                         |
+| 22 Apr 2026 | [Registration Processor & ID Repository 1.2.1.3 & 1.2.3.0](registration-processor-1.2.1.3-and-id-repository-1.2.3.0/) | <mark style="background-color:purple;">Major</mark> | Platform module |                                                                                         | Fixes email handles with underscores and tightens biometric-update validation.              |
+| 22 Jan 2026 | [ID Authentication & Resident 1.2.1.3](id-authentication-1.2.1.3-and-resident-1.2.1.3.md)                             | <mark style="background-color:green;">Patch</mark>  | Platform module |                                                                                         | Fixes to the Resident and ID Authentication automation scripts for Infra 0.1.0.             |
+{% endtab %}
+
+{% tab title="Products & tools (14)" icon="screwdriver-wrench" %}
+**Released separately after v1.2.1.0 and before v1.2.1.1 (14 releases) · 26 Dec 2025 – 22 Sep 2026**
 
 | Date        | Release                                                                                                               | Type                                                | Kind            | Next platform release (v1.2.1.1) ships                                                  | Description                                                                                 |
 | ----------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | --------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -171,10 +192,8 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 | 2 Sep 2026  | [Partner Management System 1.2.2.4](partner-management-system-1.2.2.4-patch/)                                         | <mark style="background-color:green;">Patch</mark>  | Separate module |                                                                                         | Stronger automation tests, simpler database upgrade and rollback scripts, SonarCloud fixes. |
 | 28 Jul 2026 | [Android Registration Client v1.1.1](android-registration-client-v1.1.1/)                                             | <mark style="background-color:green;">Patch</mark>  | Separate module |                                                                                         | Code quality, security configuration and maintainability fixes.                             |
 | 5 Jun 2026  | [Android Registration Client v1.1.0](android-registration-client-v1.1.0/)                                             | <mark style="background-color:blue;">Minor</mark>   | Separate module |                                                                                         | Java 21 support, security hardening and interoperability improvements.                      |
-| 28 May 2026 | [MOSIP Component Release (15 repos) v1.3.1](mosip-component-release-v1.3.1.md)                                        | <mark style="background-color:green;">Patch</mark>  | Platform module | v1.3.2 of 5 of the 15: audit-manager, khazana, mosip-data, websub, artifactory-ref-impl | Corrects invalid licence folder paths across multiple repositories.                         |
 | 20 May 2026 | [Partner Management System Revamp 1.3.0-beta.5](partner-management-system-revamp-1.3.0-beta.5/)                       | <mark style="background-color:orange;">Beta</mark>  | Separate module |                                                                                         | Onboarding for Credential and Manual Adjudication partners; DataShare policy validation.    |
 | 20 May 2026 | [API Test Commons v1.6.0](api-test-commons-releases/v1.6.0.md)                                                        |                                                     | Tooling         |                                                                                         | Authentication handling, DSL request and response logging, configuration clean-up.          |
-| 22 Apr 2026 | [Registration Processor & ID Repository 1.2.1.3 & 1.2.3.0](registration-processor-1.2.1.3-and-id-repository-1.2.3.0/) | <mark style="background-color:purple;">Major</mark> | Platform module |                                                                                         | Fixes email handles with underscores and tightens biometric-update validation.              |
 | 20 Apr 2026 | [DSL Orchestrator & Packet Creator v1.2.2.0](v1.2.2.0-dsl.md)                                                         | <mark style="background-color:blue;">Minor</mark>   | Tooling         |                                                                                         | DSL release for environments running on Java 11.                                            |
 | 10 Apr 2026 | [Android Registration Client v1.0.1](android-registration-client-v1.0.1/)                                             |                                                     | Separate module |                                                                                         | Less hard-coded configuration, fuller audit logging and security improvements.              |
 | 25 Mar 2026 | [DSL Orchestrator & Packet Creator v1.4.0](v1.4.0-dsl.md)                                                             | <mark style="background-color:blue;">Minor</mark>   | Tooling         |                                                                                         | Wider test coverage, better reporting and more reliable execution.                          |
@@ -182,7 +201,6 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 | 24 Mar 2026 | [Infra (Rapid Deployment) 0.2.0](0.2.0-infra.md)                                                                      | <mark style="background-color:blue;">Minor</mark>   | Tooling         | infra v0.3.1                                                                            | Adds eSignet 1.4.2 integration to the rapid deployment model.                               |
 | 4 Feb 2026  | [Partner Management System Revamp 1.3.0-beta.4](partner-management-system-revamp-1.3.0-beta.4/)                       | <mark style="background-color:orange;">Beta</mark>  | Separate module |                                                                                         | ABIS partner type, simpler admin onboarding, OIDC client options and notifications.         |
 | 22 Jan 2026 | [Infra (Rapid Deployment) 0.1.0](0.1.0-infra.md)                                                                      |                                                     | Tooling         | infra v0.3.1                                                                            | Stability and configuration fixes, expanded deployment documentation.                       |
-| 22 Jan 2026 | [ID Authentication & Resident 1.2.1.3](id-authentication-1.2.1.3-and-resident-1.2.1.3.md)                             | <mark style="background-color:green;">Patch</mark>  | Platform module |                                                                                         | Fixes to the Resident and ID Authentication automation scripts for Infra 0.1.0.             |
 | 22 Jan 2026 | [API Test Commons v1.3.6](api-test-commons-releases/v1.3.6.md)                                                        | <mark style="background-color:green;">Patch</mark>  | Tooling         |                                                                                         | Fixes a configuration issue found after v1.3.5.                                             |
 {% endtab %}
 {% endtabs %}
@@ -216,8 +234,16 @@ N/A
 | mosip-helm        | [1.2.0.3](https://github.com/mosip/mosip-helm/tree/v1.2.0.3)        |
 {% endtab %}
 
-{% tab title="Updates After This Release (7)" icon="puzzle-piece-simple" %}
-**Released separately after 1.2.0.4 and before v1.2.1.0 (7 releases) · 27 Oct 2025 – 25 Dec 2025**
+{% tab title="Updates After This Release (1)" icon="puzzle-piece-simple" %}
+**Released separately after 1.2.0.4 and before v1.2.1.0 (1 release) · 27 Oct 2025 – 25 Dec 2025**
+
+| Date        | Release                                                                                                     | Type                                               | Kind            | Next platform release (v1.2.1.0) ships | Description                                                              |
+| ----------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | --------------- | -------------------------------------- | ------------------------------------------------------------------------ |
+| 17 Nov 2025 | [ID Repository & ID Authentication 1.2.2.4 & 1.2.1.2](1.2.2.4-id-repository-and-1.2.1.2-id-authentication/) | <mark style="background-color:green;">Patch</mark> | Platform module |                                        | Critical bug fixes, automation reliability and infra compatibility.      |
+{% endtab %}
+
+{% tab title="Products & tools (6)" icon="screwdriver-wrench" %}
+**Released separately after 1.2.0.4 and before v1.2.1.0 (6 releases) · 27 Oct 2025 – 25 Dec 2025**
 
 | Date        | Release                                                                                                     | Type                                               | Kind            | Next platform release (v1.2.1.0) ships | Description                                                              |
 | ----------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | --------------- | -------------------------------------- | ------------------------------------------------------------------------ |
@@ -225,7 +251,6 @@ N/A
 | 1 Dec 2025  | [Android Registration Client v1.0.0](android-registration-client-v1.0.0/)                                   |                                                    | Separate module |                                        | GA release with GPS tracking and applicant biometric correction.         |
 | 28 Nov 2025 | [API Test Commons v1.3.5](api-test-commons-releases/v1.3.5.md)                                              |                                                    | Tooling         |                                        | Feature and stability update to the functional test framework.           |
 | 27 Nov 2025 | [Partner Management System 1.2.2.3](partner-management-system-1.2.2.3/)                                     | <mark style="background-color:green;">Patch</mark> | Separate module |                                        | Fixes critical functional bugs and automation issues.                    |
-| 17 Nov 2025 | [ID Repository & ID Authentication 1.2.2.4 & 1.2.1.2](1.2.2.4-id-repository-and-1.2.1.2-id-authentication/) | <mark style="background-color:green;">Patch</mark> | Platform module |                                        | Critical bug fixes, automation reliability and infra compatibility.      |
 | 13 Nov 2025 | [Partner Management System Revamp 1.3.0-beta.3](partner-management-system-revamp-1.3.0-beta.3/)             | <mark style="background-color:orange;">Beta</mark> | Separate module |                                        | End-to-end support for MISP partners.                                    |
 | 27 Oct 2025 | [Infra (Rapid Deployment) 0.1.0-beta.1](0.1.0-beta-mosip-rapid-deployment-infrastructure.md)                | <mark style="background-color:orange;">Beta</mark> | Tooling         |                                        | First beta of the rapid deployment infrastructure.                       |
 {% endtab %}
@@ -267,14 +292,21 @@ N/A
 | packet-manager       | [v1.2.0.4](https://github.com/mosip/packet-manager/tree/v1.2.0.4)                  |
 {% endtab %}
 
-{% tab title="Updates After This Release (4)" icon="puzzle-piece-simple" %}
-**Released separately after 1.2.0.3 and before 1.2.0.4 (4 releases) · 5 Sep 2025 – 26 Oct 2025**
+{% tab title="Updates After This Release (2)" icon="puzzle-piece-simple" %}
+**Released separately after 1.2.0.3 and before 1.2.0.4 (2 releases) · 5 Sep 2025 – 26 Oct 2025**
+
+| Date        | Release                                                        | Type                                               | Kind            | Next platform release (1.2.0.4) ships | Description                                            |
+| ----------- | -------------------------------------------------------------- | -------------------------------------------------- | --------------- | ------------------------------------- | ------------------------------------------------------ |
+| 5 Sep 2025  | [Admin Services 1.2.1.3](1.2.1.3-admin-services.md)            | <mark style="background-color:green;">Patch</mark> | Platform module |                                       | Fixes to the Admin Services automation test suites.    |
+| 5 Sep 2025  | [Pre Registration 1.2.0.3](1.2.0.3-pre-registration.md)        | <mark style="background-color:green;">Patch</mark> | Platform module |                                       | Fixes to the Pre-Registration automation test suites.  |
+{% endtab %}
+
+{% tab title="Products & tools (2)" icon="screwdriver-wrench" %}
+**Released separately after 1.2.0.3 and before 1.2.0.4 (2 releases) · 5 Sep 2025 – 26 Oct 2025**
 
 | Date        | Release                                                        | Type                                               | Kind            | Next platform release (1.2.0.4) ships | Description                                            |
 | ----------- | -------------------------------------------------------------- | -------------------------------------------------- | --------------- | ------------------------------------- | ------------------------------------------------------ |
 | 22 Sep 2025 | [API Test Commons v1.3.4](api-test-commons-releases/v1.3.4.md) | <mark style="background-color:green;">Patch</mark> | Tooling         |                                       | Helm chart enhancements.                               |
-| 5 Sep 2025  | [Admin Services 1.2.1.3](1.2.1.3-admin-services.md)            | <mark style="background-color:green;">Patch</mark> | Platform module |                                       | Fixes to the Admin Services automation test suites.    |
-| 5 Sep 2025  | [Pre Registration 1.2.0.3](1.2.0.3-pre-registration.md)        | <mark style="background-color:green;">Patch</mark> | Platform module |                                       | Fixes to the Pre-Registration automation test suites.  |
 | 5 Sep 2025  | [DSL Orchestrator & Packet Creator v1.2.1.0](dsl-v1.2.1.0.md)  | <mark style="background-color:blue;">Minor</mark>  | Tooling         |                                       | Biometric variation generation and new test scenarios. |
 {% endtab %}
 {% endtabs %}
@@ -310,38 +342,45 @@ N/A
 | partner-management-portal | [v1.2.0.2](https://github.com/mosip/partner-management-portal/tree/v1.2.0.2) |
 {% endtab %}
 
-{% tab title="Updates After This Release (27)" icon="puzzle-piece-simple" %}
-**Released separately after 1.2.0.2 and before 1.2.0.3 (27 releases) · 5 Apr 2024 – 4 Sep 2025**
+{% tab title="Updates After This Release (10)" icon="puzzle-piece-simple" %}
+**Released separately after 1.2.0.2 and before 1.2.0.3 (10 releases) · 5 Apr 2024 – 4 Sep 2025**
+
+| Date        | Release                                                                                         | Type                                                            | Kind            | Next platform release (1.2.0.3) ships         | Description                                                                         |
+| ----------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | --------------- | --------------------------------------------- | ----------------------------------------------------------------------------------- |
+| 7 Jul 2025  | [ID Repository 1.2.2.2](1.2.2.2-id-repository.md)                                               | <mark style="background-color:green;">Patch</mark>              | Platform module | id-repository v1.2.2.3                        | Fixes to the ID Repository automation test suites.                                  |
+| 7 Jul 2025  | [ID Authentication 1.2.1.1-beta](1.2.1.1-beta-id-authentication.md)                             | <mark style="background-color:green;">Patch</mark>              | Platform module | id-authentication v1.2.1.2-beta.1             | Fixes to the ID Authentication automation test suites.                              |
+| 7 Jul 2025  | [Pre Registration 1.2.0.2](1.2.0.2-pre-registration.md)                                         | <mark style="background-color:green;">Patch</mark>              | Platform module |                                               | Fixes to the Pre-Registration automation test suites.                               |
+| 7 Jul 2025  | [Resident Services 1.2.1.2](1.2.1.2-resident-services.md)                                       | <mark style="background-color:green;">Patch</mark>              | Platform module |                                               | Fixes to the Resident Services automation test suites.                              |
+| 7 Jul 2025  | [Admin Services 1.2.1.2](1.2.1.2-admin-services.md)                                             | <mark style="background-color:green;">Patch</mark>              | Platform module |                                               | Fixes to the Admin Services automation test suites.                                 |
+| 27 May 2025 | [Registration v1.2.1.1](registration-v1.2.1.1.md)                                               | <mark style="background-color:green;">Patch</mark>              | Platform module | registration v1.2.1.2                         | Critical fixes for Credential Requestor, Registration Processor and Notification.   |
+| 16 Apr 2025 | [Registration Processor v1.2.1.0](v1.2.1.0-registration-processor/)                             |                                                                 | Platform module | registration v1.2.1.2                         | Supports packet creation from external sources for easier integration.              |
+| 8 Jan 2025  | [Registration Processor & ID Repository 1.2.0.2](1.2.0.2-reg-processor-and-id-repo/)            |                                                                 | Platform module | registration v1.2.1.2, id-repository v1.2.2.3 | Custom Handle support during new registration with the Android Registration Client. |
+| 26 Aug 2024 | [MOSIP Config 1.2.2.0](1.2.2.0-mosip-config.md)                                                 |                                                                 | Platform module | mosip-config v1.2.4.2                         | Routes biometric data updates correctly to manual adjudication.                     |
+| 3 May 2024  | [ID Authentication 1.2.1.0](1.2.1.0/)                                                           |                                                                 | Platform module | id-authentication v1.2.1.2-beta.1             | Resolves UIN and VID related errors during authentication.                          |
+{% endtab %}
+
+{% tab title="Products & tools (17)" icon="screwdriver-wrench" %}
+**Released separately after 1.2.0.2 and before 1.2.0.3 (17 releases) · 5 Apr 2024 – 4 Sep 2025**
 
 | Date        | Release                                                                                         | Type                                                            | Kind            | Next platform release (1.2.0.3) ships         | Description                                                                         |
 | ----------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | --------------- | --------------------------------------------- | ----------------------------------------------------------------------------------- |
 | 29 Aug 2025 | [Partner Management System Revamp 1.3.0-beta.2](partner-management-system-revamp-1.3.0-beta.2/) | <mark style="background-color:orange;">Beta</mark>              | Separate module |                                               | Java 21 upgrade; FTM chip certificate, SBI and API key notifications.               |
 | 8 Aug 2025  | [Android Registration Client v0.12.0](android-registration-client-0.12.0/)                      | <mark style="background-color:orange;">Beta</mark>              | Separate module |                                               | Forgot password, AID QR code scan and Lost UIN.                                     |
 | 24 Jul 2025 | [Partner Management System Revamp 1.3.0-beta.1](pms-revamp-1.3.0-beta.1.md)                     | <mark style="background-color:orange;">Beta</mark>              | Separate module |                                               | Java 21 upgrade and certificate expiry notifications.                               |
-| 7 Jul 2025  | [ID Repository 1.2.2.2](1.2.2.2-id-repository.md)                                               | <mark style="background-color:green;">Patch</mark>              | Platform module | id-repository v1.2.2.3                        | Fixes to the ID Repository automation test suites.                                  |
-| 7 Jul 2025  | [ID Authentication 1.2.1.1-beta](1.2.1.1-beta-id-authentication.md)                             | <mark style="background-color:green;">Patch</mark>              | Platform module | id-authentication v1.2.1.2-beta.1             | Fixes to the ID Authentication automation test suites.                              |
-| 7 Jul 2025  | [Pre Registration 1.2.0.2](1.2.0.2-pre-registration.md)                                         | <mark style="background-color:green;">Patch</mark>              | Platform module |                                               | Fixes to the Pre-Registration automation test suites.                               |
-| 7 Jul 2025  | [Resident Services 1.2.1.2](1.2.1.2-resident-services.md)                                       | <mark style="background-color:green;">Patch</mark>              | Platform module |                                               | Fixes to the Resident Services automation test suites.                              |
-| 7 Jul 2025  | [Admin Services 1.2.1.2](1.2.1.2-admin-services.md)                                             | <mark style="background-color:green;">Patch</mark>              | Platform module |                                               | Fixes to the Admin Services automation test suites.                                 |
 | 5 Jul 2025  | [Partner Management System Revamp 1.2.2.2](pms-revamp-v1.2.2.2.md)                              | <mark style="background-color:green;">Patch</mark>              | Separate module |                                               | Fixes backward compatibility with earlier MOSIP platform versions.                  |
 | 1 Jul 2025  | [API Test Commons v1.3.3](api-test-commons-releases/v1.3.3.md)                                  | <mark style="background-color:green;">Patch</mark>              | Tooling         |                                               | Watchdog-based execution control, richer reporting and Slack notifications.         |
-| 27 May 2025 | [Registration v1.2.1.1](registration-v1.2.1.1.md)                                               | <mark style="background-color:green;">Patch</mark>              | Platform module | registration v1.2.1.2                         | Critical fixes for Credential Requestor, Registration Processor and Notification.   |
 | 21 May 2025 | [Partner Management System Revamp 1.2.2.1](pms-revamp-release-1.2.2.1-patch/)                   | <mark style="background-color:green;">Patch</mark>              | Separate module |                                               | Makes PMS Revamp backward compatible with earlier MOSIP platform versions.          |
-| 16 Apr 2025 | [Registration Processor v1.2.1.0](v1.2.1.0-registration-processor/)                             |                                                                 | Platform module | registration v1.2.1.2                         | Supports packet creation from external sources for easier integration.              |
 | 9 Apr 2025  | [Android Registration Client v0.11.0](android-registration-client-v0.11.0/)                     |                                                                 | Separate module |                                               | Handles during new registration, operator onboarding updates and dashboard.         |
 | 27 Mar 2025 | [API Test Commons v1.3.2](api-test-commons-releases/v1.3.2.md)                                  |                                                                 | Tooling         |                                               | YAML loading improvements, security fixes and bug resolutions.                      |
 | 10 Mar 2025 | [Partner Management System 1.2.2.0](partner-management-system-1.2.2.0/)                         |                                                                 | Separate module |                                               | New Partner Management System UI with all legacy features.                          |
 | 28 Jan 2025 | [Resident Services v0.9.1](resident-services-v0.9.1/)                                           | <mark style="background-color:green;">Patch</mark>              | Separate module |                                               | Bug fixes, security and performance improvements after v0.9.0.                      |
 | 28 Jan 2025 | [API Test Commons v1.3.1](api-test-commons-releases/v1.3.1.md)                                  |                                                                 | Tooling         |                                               | Enhancements and bug fixes to the functional tests.                                 |
-| 8 Jan 2025  | [Registration Processor & ID Repository 1.2.0.2](1.2.0.2-reg-processor-and-id-repo/)            |                                                                 | Platform module | registration v1.2.1.2, id-repository v1.2.2.3 | Custom Handle support during new registration with the Android Registration Client. |
 | 12 Dec 2024 | [API Test Commons v1.3.0](api-test-commons-releases/v1.3.0.md)                                  |                                                                 | Tooling         |                                               | New features and enhancements to the functional tests.                              |
 | 10 Sep 2024 | [Android Registration Client 0.11.0-beta.1](android-registration-client-0.11.0-beta.1/)         | <mark style="background-color:orange;">Beta</mark>              | Separate module |                                               | Supervisor's approval and manual application upload or export.                      |
 | 3 Sep 2024  | [Partner Management System 1.3.0-dp.1](partner-management-system-1.3.0-dp1/)                    | <mark style="background-color:orange;">Developer Preview</mark> | Separate module |                                               | First step of the PMS revamp: the new Partner Management Portal.                    |
-| 26 Aug 2024 | [MOSIP Config 1.2.2.0](1.2.2.0-mosip-config.md)                                                 |                                                                 | Platform module | mosip-config v1.2.4.2                         | Routes biometric data updates correctly to manual adjudication.                     |
 | 5 Aug 2024  | [API Test Commons v1.2.1](api-test-commons-releases-1.md)                                       |                                                                 | Tooling         |                                               | New features and enhancements to the functional tests.                              |
 | 14 Jun 2024 | [Android Registration Client v0.10.0](android-registration-client-v0.10.0/)                     | <mark style="background-color:orange;">Beta</mark>              | Separate module |                                               | Operator onboarding and dashboard.                                                  |
 | 30 May 2024 | [Resident Services 0.9.0](resident-services-0.9.0/)                                             |                                                                 | Separate module |                                               | Resident self-services; runs on MOSIP platform 1.2.0.1.                             |
-| 3 May 2024  | [ID Authentication 1.2.1.0](1.2.1.0/)                                                           |                                                                 | Platform module | id-authentication v1.2.1.2-beta.1             | Resolves UIN and VID related errors during authentication.                          |
 {% endtab %}
 {% endtabs %}
 
@@ -417,7 +456,11 @@ Brings together everything released in beta, including the upgrade to V3 archite
 {% endtab %}
 
 {% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}
-No separate component releases between 1.2.0.1 and 1.2.0.2 (19 Mar 2024 – 4 Apr 2024).
+No platform module releases recorded for this period (19 Mar 2024 – 4 Apr 2024).
+{% endtab %}
+
+{% tab title="Products & tools (0)" icon="screwdriver-wrench" %}
+No product or tooling releases recorded for this period (19 Mar 2024 – 4 Apr 2024).
 {% endtab %}
 {% endtabs %}
 
@@ -480,7 +523,13 @@ N/A
 | mosip-functional-tests      | [v1.2.0](https://github.com/mosip/mosip-functional-tests/tree/v1.2.0)      |
 {% endtab %}
 
-{% tab title="Updates After This Release (3)" icon="puzzle-piece-simple" %}
+{% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}
+**Released separately after 1.2.0 and before 1.2.0.1 (0 releases) · 14 Feb 2022 – 18 Mar 2024**
+
+No platform module releases recorded for this period.
+{% endtab %}
+
+{% tab title="Products & tools (3)" icon="screwdriver-wrench" %}
 **Released separately after 1.2.0 and before 1.2.0.1 (3 releases) · 14 Feb 2022 – 18 Mar 2024**
 
 | Date        | Release                                                                      | Type                                                            | Kind            | Next platform release (1.2.0.1) ships | Description                                                |
