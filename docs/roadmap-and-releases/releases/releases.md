@@ -47,6 +47,8 @@ Performance, stability and resource optimisation across the Registration Process
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
+Refer to the [v1.2.1.1 release notes](v1.2.1.1/) for details, including [repositories released](v1.2.1.1/#repositories-released) and [compatible modules](v1.2.1.1/#compatible-modules).
+
 <details>
 
 <summary><strong>Repositories shipped with v1.2.1.1 (19)</strong></summary>
@@ -130,7 +132,11 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-**Repositories shipped with v1.2.1.0 (37)**
+Refer to the [v1.2.1.0 release notes](v1.2.1.0/) for details, including [repositories released](v1.2.1.0/#repositories-released) and the [compatibility matrix](v1.2.1.0/#compatibility-matrix).
+
+<details>
+
+<summary><strong>Repositories shipped with v1.2.1.0 (37)</strong></summary>
 
 | Repository           | Version                                                             |
 | -------------------- | ------------------------------------------------------------------- |
@@ -172,7 +178,11 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 | pre-registration     | [v1.3.0](https://github.com/mosip/pre-registration/tree/v1.3.0)     |
 | pre-registration-ui  | [v1.3.0](https://github.com/mosip/pre-registration-ui/tree/v1.3.0)  |
 
-**Compatible modules (5)**
+</details>
+
+<details>
+
+<summary><strong>Compatible modules (5)</strong></summary>
 
 | Module                     | Compatible version                                                             |
 | -------------------------- | ------------------------------------------------------------------------------ |
@@ -181,6 +191,9 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 | Resident Portal - UI       | [v0.9.0](https://github.com/mosip/resident-ui/releases/tag/v0.9.0)             |
 | Registration Client        | [v1.2.0.2](https://github.com/mosip/registration-client/tree/v1.2.0.2)         |
 | mosip-automation-tests     | [v1.3.0](https://github.com/mosip/mosip-automation-tests/tree/release-1.3.x)   |
+
+</details>
+
 {% endtab %}
 
 {% tab title="Updates After This Release (3)" icon="puzzle-piece-simple" %}
@@ -214,7 +227,11 @@ N/A
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-**Repositories shipped with 1.2.0.4 (5)**
+Refer to the [1.2.0.4 release notes](1.2.0.4.md) for details, including the [repositories released](1.2.0.4.md#repository-released).
+
+<details>
+
+<summary><strong>Repositories shipped with 1.2.0.4 (5)</strong></summary>
 
 | Repository        | Version                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -223,6 +240,9 @@ N/A
 | mosip-file-server | [1.2.0.2](https://github.com/mosip/mosip-file-server/tree/v1.2.0.2) |
 | mosip-config      | [1.2.4.3](https://github.com/mosip/mosip-config/tree/v1.2.4.3-beta) |
 | mosip-helm        | [1.2.0.3](https://github.com/mosip/mosip-helm/tree/v1.2.0.3)        |
+
+</details>
+
 {% endtab %}
 
 {% tab title="Updates After This Release (1)" icon="puzzle-piece-simple" %}
@@ -256,7 +276,11 @@ N/A
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-**Repositories shipped with 1.2.0.3 (12)**
+Refer to the [1.2.0.3 release notes](1.2.0.3.md) for details, including the [repositories released](1.2.0.3.md#repository-released).
+
+<details>
+
+<summary><strong>Repositories shipped with 1.2.0.3 (12)</strong></summary>
 
 | Repository           | Version                                                                            |
 | -------------------- | ---------------------------------------------------------------------------------- |
@@ -272,6 +296,9 @@ N/A
 | id-authentication    | [v1.2.1.2-beta.1](https://github.com/mosip/id-authentication/tree/v1.2.1.2-beta.1) |
 | id-repository        | [v1.2.2.3](https://github.com/mosip/id-repository/tree/v1.2.2.3)                   |
 | packet-manager       | [v1.2.0.4](https://github.com/mosip/packet-manager/tree/v1.2.0.4)                  |
+
+</details>
+
 {% endtab %}
 
 {% tab title="Updates After This Release (2)" icon="puzzle-piece-simple" %}
@@ -308,7 +335,11 @@ N/A
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-**Repositories shipped with 1.2.0.2 (7)**
+Refer to the [1.2.0.2 release notes](1.2.0.2/) for details, including the [repositories released](1.2.0.2/#repository-released).
+
+<details>
+
+<summary><strong>Repositories shipped with 1.2.0.2 (7)</strong></summary>
 
 | Repository                | Version                                                                      |
 | ------------------------- | ---------------------------------------------------------------------------- |
@@ -319,6 +350,9 @@ N/A
 | mosip-helm                | [v1.2.0.2](https://github.com/mosip/mosip-helm/tree/v1.2.0.2)                |
 | k8s-infra                 | [v1.2.0.2](https://github.com/mosip/k8s-infra/tree/v1.2.0.2)                 |
 | partner-management-portal | [v1.2.0.2](https://github.com/mosip/partner-management-portal/tree/v1.2.0.2) |
+
+</details>
+
 {% endtab %}
 
 {% tab title="Updates After This Release (10)" icon="puzzle-piece-simple" %}
@@ -355,7 +389,11 @@ Brings together everything released in beta, including the upgrade to V3 archite
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-**Repositories shipped with 1.2.0.1 (44)**
+Refer to the [1.2.0.1 release notes](release-notes-1.2.0.1/) for details, including the [repositories released](release-notes-1.2.0.1/#repository-released).
+
+<details>
+
+<summary><strong>Repositories shipped with 1.2.0.1 (44)</strong></summary>
 
 | Repository                  | Version                                                                        |
 | --------------------------- | ------------------------------------------------------------------------------ |
@@ -403,6 +441,9 @@ Brings together everything released in beta, including the upgrade to V3 archite
 | tusd-server                 | [v1.2.0.1](https://github.com/mosip/tusd-server/tree/v1.2.0.1)                 |
 | converters                  | [v1.2.0.1](https://github.com/mosip/converters/tree/v1.2.0.1)                  |
 | websub                      | [v1.2.0.1](https://github.com/mosip/websub/tree/v1.2.0.1)                      |
+
+</details>
+
 {% endtab %}
 
 {% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}
@@ -432,7 +473,11 @@ N/A
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-**Repositories shipped with 1.2.0 (35)**
+Refer to the [1.2.0 release notes](release-notes/) for details, including the repositories released.
+
+<details>
+
+<summary><strong>Repositories shipped with 1.2.0 (35)</strong></summary>
 
 | Repository                  | Version                                                                    |
 | --------------------------- | -------------------------------------------------------------------------- |
@@ -471,6 +516,9 @@ N/A
 | mosip-infra                 | [v1.2.0-rc1](https://github.com/mosip/mosip-infra/tree/v1.2.0-rc1)         |
 | mosip-automation-tests      | [v1.2.0](https://github.com/mosip/mosip-automation-tests/tree/v1.2.0)      |
 | mosip-functional-tests      | [v1.2.0](https://github.com/mosip/mosip-functional-tests/tree/v1.2.0)      |
+
+</details>
+
 {% endtab %}
 
 {% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}
