@@ -50,13 +50,11 @@ Performance, stability and resource optimisation across the Registration Process
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-Refer to the [v1.2.1.1 release notes](v1.2.1.1/) for details, including [repositories released](v1.2.1.1/README.md#repositories-released) and [compatible modules](v1.2.1.1/README.md#compatible-modules).
+Refer to the [v1.2.1.1 release notes](v1.2.1.1/) for details, including [repositories released](v1.2.1.1/#repositories-released) and [compatible modules](v1.2.1.1/#compatible-modules).
 
 <details>
 
 <summary><strong>Repositories shipped with v1.2.1.1 (19)</strong></summary>
-
-
 
 | Repository           | Version                                                             |
 | -------------------- | ------------------------------------------------------------------- |
@@ -82,8 +80,6 @@ Refer to the [v1.2.1.1 release notes](v1.2.1.1/) for details, including [reposit
 
 </details>
 
-
-
 <details>
 
 <summary><strong>Compatible modules (5)</strong></summary>
@@ -97,8 +93,6 @@ Refer to the [v1.2.1.1 release notes](v1.2.1.1/) for details, including [reposit
 | mosip-automation-test       | [v1.4.0](https://github.com/mosip/mosip-automation-tests/tree/v1.4.0)          |
 
 </details>
-
-
 {% endtab %}
 
 {% tab title="Updates After This Release (3)" icon="puzzle-piece-simple" %}
@@ -110,7 +104,10 @@ Refer to the [v1.2.1.1 release notes](v1.2.1.1/) for details, including [reposit
 {% tab title="Others (2)" icon="screwdriver-wrench" %}
 **Released separately after v1.2.1.1 (2 releases) · 23 Sep 2026 – Present**
 
-<table><thead><tr><th>Date</th><th>Release</th><th>Type</th><th>Kind</th><th>Description</th></tr></thead><tbody><tr><td>21 Nov 2026</td><td><a href="partner-management-service-1.3.0/">Partner Management Service 1.3.0</a></td><td></td><td>Separate module</td><td>Adds online verification partner onboarding and API enhancements.</td></tr><tr><td>11 Nov 2026</td><td><a href="android-registration-client-v1.2.0/">Android Registration Client v1.2.0</a></td><td>Developer Release</td><td>Separate module</td><td>Adds registration centre remapping and separate master data and pre-registration data synchronisation.</td></tr></tbody></table>
+| Date        | Release                                                                   | Type              | Kind            | Description                                                                                            |
+| ----------- | ------------------------------------------------------------------------- | ----------------- | --------------- | ------------------------------------------------------------------------------------------------------ |
+| 21 Nov 2026 | [Partner Management Service 1.3.0](partner-management-service-1.3.0/)     |                   | Separate module | Adds online verification partner onboarding and API enhancements.                                      |
+| 11 Nov 2026 | [Android Registration Client v1.2.0](android-registration-client-v1.2.0/) | Developer Release | Separate module | Adds registration centre remapping and separate master data and pre-registration data synchronisation. |
 {% endtab %}
 {% endtabs %}
 
@@ -135,7 +132,7 @@ Stable, production-ready migration from Java 11 to Java 21, consolidating the 1.
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-Refer to the [v1.2.1.0 release notes](v1.2.1.0/) for details, including [repositories released](v1.2.1.0/README.md#repositories-released) and the [compatibility matrix](v1.2.1.0/README.md#compatibility-matrix).
+Refer to the [v1.2.1.0 release notes](v1.2.1.0/) for details, including [repositories released](v1.2.1.0/#repositories-released) and the [compatibility matrix](v1.2.1.0/#compatibility-matrix).
 
 <details>
 
@@ -196,7 +193,6 @@ Refer to the [v1.2.1.0 release notes](v1.2.1.0/) for details, including [reposit
 | mosip-automation-tests     | [v1.3.0](https://github.com/mosip/mosip-automation-tests/tree/release-1.3.x)   |
 
 </details>
-
 {% endtab %}
 
 {% tab title="Updates After This Release (3)" icon="puzzle-piece-simple" %}
@@ -245,7 +241,6 @@ Refer to the [1.2.0.4 release notes](1.2.0.4.md) for details, including the [rep
 | mosip-helm        | [1.2.0.3](https://github.com/mosip/mosip-helm/tree/v1.2.0.3)        |
 
 </details>
-
 {% endtab %}
 
 {% tab title="Updates After This Release (1)" icon="puzzle-piece-simple" %}
@@ -301,7 +296,6 @@ Refer to the [1.2.0.3 release notes](1.2.0.3.md) for details, including the [rep
 | packet-manager       | [v1.2.0.4](https://github.com/mosip/packet-manager/tree/v1.2.0.4)                  |
 
 </details>
-
 {% endtab %}
 
 {% tab title="Updates After This Release (2)" icon="puzzle-piece-simple" %}
@@ -338,7 +332,7 @@ N/A
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-Refer to the [1.2.0.2 release notes](1.2.0.2/) for details, including the [repositories released](1.2.0.2/README.md#repository-released).
+Refer to the [1.2.0.2 release notes](1.2.0.2/) for details, including the [repositories released](1.2.0.2/#repository-released).
 
 <details>
 
@@ -355,7 +349,6 @@ Refer to the [1.2.0.2 release notes](1.2.0.2/) for details, including the [repos
 | partner-management-portal | [v1.2.0.2](https://github.com/mosip/partner-management-portal/tree/v1.2.0.2) |
 
 </details>
-
 {% endtab %}
 
 {% tab title="Updates After This Release (10)" icon="puzzle-piece-simple" %}
@@ -392,7 +385,7 @@ Brings together everything released in beta, including the upgrade to V3 archite
 {% endtab %}
 
 {% tab title="Included in This Release" icon="cubes" %}
-Refer to the [1.2.0.1 release notes](release-notes-1.2.0.1/) for details, including the [repositories released](release-notes-1.2.0.1/README.md#repository-released).
+Refer to the [1.2.0.1 release notes](release-notes-1.2.0.1/) for details, including the [repositories released](release-notes-1.2.0.1/#repository-released).
 
 <details>
 
@@ -446,7 +439,6 @@ Refer to the [1.2.0.1 release notes](release-notes-1.2.0.1/) for details, includ
 | websub                      | [v1.2.0.1](https://github.com/mosip/websub/tree/v1.2.0.1)                      |
 
 </details>
-
 {% endtab %}
 
 {% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}
@@ -521,7 +513,6 @@ Refer to the [1.2.0 release notes](release-notes/) for details, including the re
 | mosip-functional-tests      | [v1.2.0](https://github.com/mosip/mosip-functional-tests/tree/v1.2.0)      |
 
 </details>
-
 {% endtab %}
 
 {% tab title="Updates After This Release (0)" icon="puzzle-piece-simple" %}

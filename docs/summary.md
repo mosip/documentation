@@ -492,7 +492,7 @@
       * [Performance Test Report](roadmap-and-releases/releases/release-notes/performance-test-report.md)
       * [Security Test Report](roadmap-and-releases/releases/release-notes/security-test-report.md)
       * [Feature Health Report](roadmap-and-releases/releases/release-notes/feature-health-report.md)
-    * [Releases](roadmap-and-releases/releases/releases.md)
+    * [Pre-Registration v1.3.1 and Resident Services v1.3.2](roadmap-and-releases/releases/pre-registration-v1.3.1-and-resident-services-v1.3.2.md)
 * [General](general/README.md)
   * [Glossary](glossary.md)
   * [Resources](general/resources.md)
