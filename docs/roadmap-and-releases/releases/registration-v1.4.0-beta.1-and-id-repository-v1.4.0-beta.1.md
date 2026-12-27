@@ -1,9 +1,10 @@
 # Registration v1.4.0-beta.1 and ID Repository v1.4.0-beta.1
 
 **Version**: 1.4.0-beta.1\
-**Released**: 15 December 2026\
 **Release Type**: Minor\
 **Product**: Registration and ID Repository (REG-IDREPO)
+
+**Released**: <mark style="color:red;">**Coming Soon**</mark>!
 
 ### Release Summary
 
