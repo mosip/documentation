@@ -494,6 +494,7 @@
       * [Feature Health Report](roadmap-and-releases/releases/release-notes/feature-health-report.md)
     * [Pre-Registration v1.3.1 and Resident Services v1.3.2](roadmap-and-releases/releases/pre-registration-v1.3.1-and-resident-services-v1.3.2.md)
     * [Registration v1.4.0-beta.1 and ID Repository v1.4.0-beta.1](roadmap-and-releases/releases/registration-v1.4.0-beta.1-and-id-repository-v1.4.0-beta.1.md)
+    * [V1.5.1-DSL](roadmap-and-releases/releases/v1.5.1-dsl.md)
 * [General](general/README.md)
   * [Glossary](glossary.md)
   * [Resources](general/resources.md)
